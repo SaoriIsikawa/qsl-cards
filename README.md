@@ -149,7 +149,7 @@
 
 | 📋 QSL Information | 🖼️ QSL Preview |
 | :--- | :--- |
-| <div id="cas-2t-2026-03-25"></div><br><br> **Name:** CAS-2T, <br>丰台少年一号暨少年梦想一号 <br> **Callsign:** `CAS2T` <br> **Frequency:** 435.710 MHz <br> **Mode:** CW <br> **QSL Format:** Paper <br> **SatNOGS DB:** [41847](https://db.satnogs.org/satellite/41847) <br>[🔝 Back to Index](#top) | [![CAS-2T QSL Card 2026-03-25](assets/images/cas-2t_1.jpg)](https://db.satnogs.org/satellite/41847)<br><br>[![CAS-2T QSL Card 2026-03-25 (2)](assets/images/cas-2t_2.jpg)](https://db.satnogs.org/satellite/41847)<br><br>[![CAS-2T QSL Card 2026-03-25 (3)](assets/images/cas-2t_3.jpg)](https://db.satnogs.org/satellite/41847)<br><br>[![CAS-2T QSL Card 2026-03-25 (4)](assets/images/cas-2t_4.jpg)](https://db.satnogs.org/satellite/41847)<br><br>[![CAS-2T QSL Card 2026-03-25 (5)](assets/images/cas-2t_5.jpg)](https://db.satnogs.org/satellite/41847)<br><br>[![CAS-2T QSL Card 2026-03-25 (6)](assets/images/cas-2t_6.jpg)](https://db.satnogs.org/satellite/41847) |
+| <div id="cas-2t-2026-03-25"></div><br><br> **Name:** CAS-2T, <br>丰台少年一号暨少年梦想一号 <br> **Callsign:** `CAS2T` <br> **UTC**: 0419 <br> **Frequency:** 435.710 MHz <br> **Mode:** CW[^cas-2t] <br> **QSL Format:** Paper <br> **SatNOGS DB:** [41847](https://db.satnogs.org/satellite/41847) <br>[🔝 Back to Index](#top) | [![CAS-2T QSL Card 2026-03-25](assets/images/cas-2t_1.jpg)](https://db.satnogs.org/satellite/41847)<br><br>[![CAS-2T QSL Card 2026-03-25 (2)](assets/images/cas-2t_2.jpg)](https://db.satnogs.org/satellite/41847)<br><br>[![CAS-2T QSL Card 2026-03-25 (3)](assets/images/cas-2t_3.jpg)](https://db.satnogs.org/satellite/41847)<br><br>[![CAS-2T QSL Card 2026-03-25 (4)](assets/images/cas-2t_4.jpg)](https://db.satnogs.org/satellite/41847)<br><br>[![CAS-2T QSL Card 2026-03-25 (5)](assets/images/cas-2t_5.jpg)](https://db.satnogs.org/satellite/41847)<br><br>[![CAS-2T QSL Card 2026-03-25 (6)](assets/images/cas-2t_6.jpg)](https://db.satnogs.org/satellite/41847) |
 | <div id="scion-x-2026-11-07"></div><br><br> **Name:** SCION-X <br> **Mode:** 9k6 <br> **QSL Format:** Paper <br> **SatNOGS DB:** [98266](https://db.satnogs.org/satellite/98266) <br>[🔝 Back to Index](#top) | [![SCION-X QSL Card 2026-11-07](assets/images/2026-11-07_scion-x_no_qr.jpg)](https://db.satnogs.org/satellite/98266)  |
 | <div id="unne-1b-2026-10-08"></div><br><br> **Name:** UNNE-1B <br> **Mode:** BPSK 200 <br> **QSL Format:** Digital <br> **SatNOGS DB:** [101101](https://db.satnogs.org/satellite/101101) <br>[🔝 Back to Index](#top) | [![UNNE-1B QSL Card 2026-10-08](assets/images/2026-10-08_unne-1b.jpg)](https://db.satnogs.org/satellite/101101)  |
 | <div id="foresail-1p-2026-07-11"></div><br><br> **Name:** Foresail-1p <br> **Callsign:** `OH2F1S` <br> **Mode:** 9k6 <br> **QSL Format:** Paper <br> **SatNOGS DB:** [66778](https://db.satnogs.org/satellite/66778) <br>[🔝 Back to Index](#top) | [![Foresail-1p QSL Card 2026-07-11](assets/images/2026-07-11_foresail-1p.jpg)](https://db.satnogs.org/satellite/66778)  |
@@ -474,6 +474,7 @@
 ---
 ### 脚注内容
 
+[^cas-2t]: Reception of a CW "CAS2T FT FT TTT TTT TTT TTT TTE DED EDE DED ...... B6 TTT TTT TTT TTT CAMSAT CAMSAT"
 [^itupsat]: CW in FM.
-[^polyitan]: Reception of a text message "CQ de EM0UKPI QSL via UT4UZB k".
+[^polyitan]: Reception of a text message "CQ de EM0UKPI QSL via UT4UZB k"
 [^technosat]: CW in FM.
