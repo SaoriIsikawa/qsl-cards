@@ -135,6 +135,7 @@
 - [2026-06-19~21 RS40S White Radio Night's 2026](#white-radio-nights-2026-06-21)
 - [2026-07-20~26 RS40S International Moon Day 2026](#international-moon-day-2026-07-21)
 - [2026-10-08~10 China's Space Industry 70th Anniversary SSTV/SSDV Reception Award](#china70-award-2026)
+- [2026-11-28~29 RS40S Hamfest India 2026](#hamfest-india-2026)
 
 ## 🛰️ ISS QSL 卡
 
@@ -459,6 +460,13 @@
 **2026-10-08~10 China's Space Industry 70th Anniversary SSTV/SSDV Reception Award**  
 [🔝 Back to Index](#top)  
 ![assets/images/2026_china70_award.jpg](assets/images/2026_china70_award.jpg)
+
+---
+
+<a id="hamfest-india-2026"></a>
+**2026-11-28~29 RS40S Hamfest India 2026**  
+[🔝 Back to Index](#top)  
+![assets/images/hamfest_india_2026.jpg](assets/images/hamfest_india_2026.jpg)
 
 ## ISS QSL 卡
 
