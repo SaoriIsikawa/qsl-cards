@@ -6,6 +6,7 @@
 <tbody>
 <tr><td>
 
+[UPMSat-2 (2025-05-25)](#upmsat-2-2025-05-25)  
 [ARICA-2 (2026-04-23)](#arica-2-2026-04-23)  
 [KNACKSAT-2 (2026-02-23)](#knacksat-2-2026-02-23)  
 [CAS-2T (2026-03-25)](#cas-2t-2026-03-25)  
@@ -153,6 +154,7 @@
 
 | 📋 QSL Information | 🖼️ QSL Preview |
 | :--- | :--- |
+| <div id="upmsat-2-2025-05-25"></div><br><br> **Name:** UPMSat-2 <br> **Callsign:** `UPMST2` <br> **Mode:** 1k2 FSK <br> **QSL Format:** Digital <br> **SatNOGS DB:** [46276](https://db.satnogs.org/satellite/46276) <br>[🔝 Back to Index](#top) | [![UPMSat-2 QSL Card 2025-05-25](assets/images/2025-05-25_upmsat-2.jpg)](https://db.satnogs.org/satellite/46276)  |
 | <div id="arica-2-2026-04-23"></div><br><br> **Name:** ARICA-2 <br> **Callsign:** `JS1YSD` <br> **Mode:** CW <br> **QSL Format:** Digital <br> **SatNOGS DB:** [68796](https://db.satnogs.org/satellite/68796) <br>[🔝 Back to Index](#top) | [![ARICA-2 QSL Card 2026-04-23](assets/images/2026-04-23_arica2.jpg)](https://db.satnogs.org/satellite/68796)  |
 | <div id="knacksat-2-2026-02-23"></div><br><br> **Name:** KNACKSAT-2 <br> **Callsign:** `HS0K` <br> **Mode:** 9k6 <br> **Type:** Commercial <br> **QSL Format:** Digital <br> **SatNOGS DB:** [67683](https://db.satnogs.org/satellite/67683) <br>[🔝 Back to Index](#top) | [![KNACKSAT-2 QSL Card 2026-02-23](assets/images/2026-02-23_knacksat-2.jpg)](https://db.satnogs.org/satellite/67683)  |
 | <div id="cas-2t-2026-03-25"></div><br><br> **Name:** CAS-2T, <br>丰台少年一号暨少年梦想一号 <br> **Callsign:** `CAS2T` <br> **UTC**: 0419 <br> **Frequency:** 435.710 MHz <br> **Mode:** CW[^cas-2t] <br> **QSL Format:** Paper <br> **SatNOGS DB:** [41847](https://db.satnogs.org/satellite/41847) <br>[🔝 Back to Index](#top) | [![CAS-2T QSL Card 2026-03-25](assets/images/cas-2t_1.jpg)](https://db.satnogs.org/satellite/41847)<br><br>[![CAS-2T QSL Card 2026-03-25 (2)](assets/images/cas-2t_2.jpg)](https://db.satnogs.org/satellite/41847)<br><br>[![CAS-2T QSL Card 2026-03-25 (3)](assets/images/cas-2t_3.jpg)](https://db.satnogs.org/satellite/41847)<br><br>[![CAS-2T QSL Card 2026-03-25 (4)](assets/images/cas-2t_4.jpg)](https://db.satnogs.org/satellite/41847)<br><br>[![CAS-2T QSL Card 2026-03-25 (5)](assets/images/cas-2t_5.jpg)](https://db.satnogs.org/satellite/41847)<br><br>[![CAS-2T QSL Card 2026-03-25 (6)](assets/images/cas-2t_6.jpg)](https://db.satnogs.org/satellite/41847) |
