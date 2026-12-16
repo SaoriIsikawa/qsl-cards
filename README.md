@@ -6,6 +6,7 @@
 <tbody>
 <tr><td>
 
+[JAMX01 (2026-12-13)](#jamx01-2026-12-13)  
 [UPMSat-2 (2025-05-25)](#upmsat-2-2025-05-25)  
 [ARICA-2 (2026-04-23)](#arica-2-2026-04-23)  
 [KNACKSAT-2 (2026-02-23)](#knacksat-2-2026-02-23)  
@@ -154,6 +155,7 @@
 
 | 📋 QSL Information | 🖼️ QSL Preview |
 | :--- | :--- |
+| <div id="jamx01-2026-12-13"></div><br><br> **Name:** JAMX01, 静安梦想星 <br> **Callsign:** `BJ1BJA` <br> **Mode:** CW <br> **QSL Format:** Digital <br> **SatNOGS DB:** [100470](https://db.satnogs.org/satellite/100470) <br>[🔝 Back to Index](#top) | [![JAMX01 QSL Card 2026-12-13](assets/images/2026-12-13_jamx01.jpg)](https://db.satnogs.org/satellite/100470)  |
 | <div id="upmsat-2-2025-05-25"></div><br><br> **Name:** UPMSat-2 <br> **Callsign:** `UPMST2` <br> **Mode:** 1k2 FSK <br> **QSL Format:** Digital <br> **SatNOGS DB:** [46276](https://db.satnogs.org/satellite/46276) <br>[🔝 Back to Index](#top) | [![UPMSat-2 QSL Card 2025-05-25](assets/images/2025-05-25_upmsat-2.jpg)](https://db.satnogs.org/satellite/46276)  |
 | <div id="arica-2-2026-04-23"></div><br><br> **Name:** ARICA-2 <br> **Callsign:** `JS1YSD` <br> **Mode:** CW <br> **QSL Format:** Digital <br> **SatNOGS DB:** [68796](https://db.satnogs.org/satellite/68796) <br>[🔝 Back to Index](#top) | [![ARICA-2 QSL Card 2026-04-23](assets/images/2026-04-23_arica2.jpg)](https://db.satnogs.org/satellite/68796)  |
 | <div id="knacksat-2-2026-02-23"></div><br><br> **Name:** KNACKSAT-2 <br> **Callsign:** `HS0K` <br> **Mode:** 9k6 <br> **Type:** Commercial <br> **QSL Format:** Digital <br> **SatNOGS DB:** [67683](https://db.satnogs.org/satellite/67683) <br>[🔝 Back to Index](#top) | [![KNACKSAT-2 QSL Card 2026-02-23](assets/images/2026-02-23_knacksat-2.jpg)](https://db.satnogs.org/satellite/67683)  |
