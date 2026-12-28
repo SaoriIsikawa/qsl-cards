@@ -6,6 +6,7 @@
 <tbody>
 <tr><td>
 
+[SNIPE B, SNIPE D (2026-12-26)](#snipe-b-snipe-d-2026-12-26)  
 [JAMX01 (2026-12-13)](#jamx01-2026-12-13)  
 [JAMX01 (2026-12-12)](#jamx01-2026-12-12)  
 [UPMSat-2 (2025-05-25)](#upmsat-2-2025-05-25)  
@@ -156,6 +157,7 @@
 
 | 📋 QSL Information | 🖼️ QSL Preview |
 | :--- | :--- |
+| <div id="snipe-b-snipe-d-2026-12-26"></div><br><br> **Name:** SNIPE B, SNIPE D <br> **Mode:** 4k8 FSK <br> **QSL Format:** Digital <br> **SatNOGS DB:** [56745](https://db.satnogs.org/satellite/56745) [56744](https://db.satnogs.org/satellite/56744) <br>[🔝 Back to Index](#top) | [![SNIPE B SNIPE D QSL Card 2026-12-26](assets/images/2026-12-26_snipe-b_snipe-d.jpg)](https://db.satnogs.org/satellite/56745)  |
 | <div id="jamx01-2026-12-13"></div><br><br> **Name:** JAMX01, 静安梦想星 <br> **Callsign:** `BJ1BJA` <br> **Mode:** CW <br> **QSL Format:** Paper <br> **SatNOGS DB:** [100470](https://db.satnogs.org/satellite/100470) <br>[🔝 Back to Index](#top) | [![JAMX01 QSL Card 2026-12-13](assets/images/2026-12-13_jamx01.jpg)](https://db.satnogs.org/satellite/100470)  |
 | <div id="jamx01-2026-12-12"></div><br><br> **Name:** JAMX01, 静安梦想星 <br> **Callsign:** `BJ1BJA` <br> **Mode:** FM <br> **QSL Format:** Paper <br> **SatNOGS DB:** [100470](https://db.satnogs.org/satellite/100470) <br>[🔝 Back to Index](#top) | [![JAMX01 QSL Card 2026-12-12](assets/images/2026-12-12_jamx01.jpg)](https://db.satnogs.org/satellite/100470)  |
 | <div id="upmsat-2-2025-05-25"></div><br><br> **Name:** UPMSat-2 <br> **Callsign:** `UPMST2` <br> **Mode:** 1k2 FSK <br> **QSL Format:** Digital <br> **SatNOGS DB:** [46276](https://db.satnogs.org/satellite/46276) <br>[🔝 Back to Index](#top) | [![UPMSat-2 QSL Card 2025-05-25](assets/images/2025-05-25_upmsat-2.jpg)](https://db.satnogs.org/satellite/46276)  |
