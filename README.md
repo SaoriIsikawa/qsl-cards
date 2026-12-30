@@ -6,6 +6,9 @@
 <tbody>
 <tr><td>
 
+[BEE-1012 (2026-10-08)](#bee-1012-2026-10-08)  
+[UEL-Y-Sys (2026-10-08)](#uel-y-sys-2026-10-08)  
+[SD-1 SAT (2026-10-08)](#sd-1-sat-2026-10-08)  
 [SNIPE B, SNIPE D (2026-12-26)](#snipe-b-snipe-d-2026-12-26)  
 [JAMX01 (2026-12-13)](#jamx01-2026-12-13)  
 [JAMX01 (2026-12-12)](#jamx01-2026-12-12)  
@@ -38,6 +41,9 @@
 [CubeBug-2 (2026-03-22)](#cubebug-2-2026-03-22)  
 [LilacSat-2 (2025-05-16)](#lilacsat-2-2025-05-16)  
 [SNUGLITE-III HANA, SNUGLITE-III DURI](#snuglite-iii-hana-duri)  
+
+</td><td>
+
 [SAKHACUBE-CHOLBON (2026-08-12)](#sakhacube-cholbon-2026-08-12)  
 [SAKHACUBE-CHOLBON (2026-07-28)](#sakhacube-cholbon-2026-07-28)  
 [SAKHACUBE-CHOLBON (2026-06-01)](#sakhacube-cholbon-2026-06-01)  
@@ -45,9 +51,6 @@
 [SAKHACUBE-CHOLBON (2026-04-11)](#sakhacube-cholbon-2026-04-11)  
 [SAKHACUBE-CHOLBON (2026-03-07)](#sakhacube-cholbon-2026-03-07)  
 [SAKHACUBE-CHOLBON (2026-02-21)](#sakhacube-cholbon-2026-02-21)  
-
-</td><td>
-
 [InnoSat3, Geoscan-1 - Geoscan-6, InnoSat16](#innosat3-geoscan-1-geoscan-6-innosat16)  
 [239Alferov (2025-08-17)](#rs61s-2025-08-17)  
 [LEOPARD (2026-02-04)](#leopard-2026-02-04)  
@@ -157,6 +160,9 @@
 
 | 📋 QSL Information | 🖼️ QSL Preview |
 | :--- | :--- |
+| <div id="bee-1012-2026-10-08"></div><br><br> **Name:** BEE-1012 <br> **Mode:** 4k8 FSK <br> **QSL Format:** Digital <br> **SatNOGS DB:** [98197](https://db.satnogs.org/satellite/98197) <br>[🔝 Back to Index](#top) | [![BEE-1012 QSL Card 2026-10-08](assets/images/2026-10-08_bee-1012.jpg)](https://db.satnogs.org/satellite/98197)  |
+| <div id="uel-y-sys-2026-10-08"></div><br><br> **Name:** UEL-Y-Sys <br> **Mode:** 4k8 FSK <br> **QSL Format:** Digital <br> **SatNOGS DB:** [98198](https://db.satnogs.org/satellite/98198) <br>[🔝 Back to Index](#top) | [![UEL-Y-Sys QSL Card 2026-10-08](assets/images/2026-10-08_uel-y-sys.jpg)](https://db.satnogs.org/satellite/98198)  |
+| <div id="sd-1-sat-2026-10-08"></div><br><br> **Name:** SD-1 SAT <br> **Mode:** 4k8 FSK <br> **QSL Format:** Digital <br> **SatNOGS DB:** [98196](https://db.satnogs.org/satellite/98196) <br>[🔝 Back to Index](#top) | [![SD-1 SAT QSL Card 2026-10-08](assets/images/2026-10-08_sd-1_sat.jpg)](https://db.satnogs.org/satellite/98196)  |
 | <div id="snipe-b-snipe-d-2026-12-26"></div><br><br> **Name:** SNIPE B, SNIPE D <br> **Mode:** 4k8 FSK <br> **QSL Format:** Digital <br> **SatNOGS DB:** [56745](https://db.satnogs.org/satellite/56745) [56744](https://db.satnogs.org/satellite/56744) <br>[🔝 Back to Index](#top) | [![SNIPE B SNIPE D QSL Card 2026-12-26](assets/images/2026-12-26_snipe-b_snipe-d.jpg)](https://db.satnogs.org/satellite/56745)  |
 | <div id="jamx01-2026-12-13"></div><br><br> **Name:** JAMX01, 静安梦想星 <br> **Callsign:** `BJ1BJA` <br> **Mode:** CW <br> **QSL Format:** Paper <br> **SatNOGS DB:** [100470](https://db.satnogs.org/satellite/100470) <br>[🔝 Back to Index](#top) | [![JAMX01 QSL Card 2026-12-13](assets/images/2026-12-13_jamx01.jpg)](https://db.satnogs.org/satellite/100470)  |
 | <div id="jamx01-2026-12-12"></div><br><br> **Name:** JAMX01, 静安梦想星 <br> **Callsign:** `BJ1BJA` <br> **Mode:** FM <br> **QSL Format:** Paper <br> **SatNOGS DB:** [100470](https://db.satnogs.org/satellite/100470) <br>[🔝 Back to Index](#top) | [![JAMX01 QSL Card 2026-12-12](assets/images/2026-12-12_jamx01.jpg)](https://db.satnogs.org/satellite/100470)  |
