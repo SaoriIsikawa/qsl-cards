@@ -19,6 +19,21 @@ if not exist "%CSS%" (
   exit /b 1
 )
 
+echo [0/5] 清除EXIF...
+
+exiftool -r -overwrite_original ^
+  -Software= ^
+  -XMP:CreatorTool= ^
+  -Photoshop:WriterName= ^
+  -Photoshop:ReaderName= ^
+  -XMP-xmpMM:History= ^
+  -XMP-xmpMM:DocumentID= ^
+  -XMP-xmpMM:OriginalDocumentID= ^
+  -XMP-xmpMM:InstanceID= ^
+  -ext jpg -ext jpeg ^
+  "C:\Users\Saori\dev\qsl-cards\assets\images"
+
+
 echo [1/5] 渲染 Markdown...
 rem cmark-gfm -t html --github-pre-lang --unsafe -e table -e autolink -e strikethrough -e tasklist -e footnotes -e tagfilter "%MD%" > "%TMP_HTML%"
 comrak --gfm --unsafe -e footnotes "%MD%" > "%TMP_HTML%"
