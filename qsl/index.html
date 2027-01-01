@@ -112,7 +112,7 @@ canvas#cardCanvas{
       <div class="grid2">
         <div class="field">
           <label for="fDate">DATE (UTC)</label>
-          <input id="fDate" value="25 December 2026" autocomplete="off">
+          <input id="fDate" value="01 Jan 2027" autocomplete="off">
         </div>
         <div class="field">
           <label for="fTime">TIME (UTC)</label>
@@ -238,7 +238,7 @@ function drawCard(){
     ctx.drawImage(artImg, innerX, imgDrawY, imgDrawW, imgDrawH);
   } else {
     ctx.fillStyle = '#eceff1';
-    ctx.fillRect(innerX, innerY, imgDrawW, innerH);
+    ctx.fillRect(innerX, innerY, imgDrawW, imgDrawH);
   }
 
   // Right table area: auto-adjusted based on artwork width
@@ -247,6 +247,9 @@ function drawCard(){
   const rw = innerW - imgDrawW - GAP;
   const rh = innerH;
 
+  const toVal = document.getElementById('fTo').value.trim();
+  const dirVal = document.getElementById('fDir').value;
+
   // Callsign header
   const callY = ry + 66;
   ctx.fillStyle = '#c62828';
@@ -254,6 +257,13 @@ function drawCard(){
   ctx.textAlign = 'left';
   ctx.textBaseline = 'alphabetic';
   ctx.fillText('BG7XTQ', rx, callY);
+
+  // QSL badge on the right of the callsign
+  ctx.fillStyle = '#444444';
+  ctx.font = '700 22px "JetBrains Mono", monospace';
+  ctx.textAlign = 'right';
+  ctx.textBaseline = 'alphabetic';
+  ctx.fillText('QSL', rx + rw, callY);
 
   // Divider below callsign
   const lineY = ry + 88;
@@ -264,21 +274,29 @@ function drawCard(){
   ctx.lineTo(rx + rw, lineY);
   ctx.stroke();
 
+  // Confirmation line below the divider
+  const confirmText = 'Confirming the following:';
+  fitText(confirmText, rw, '600 {S}px "JetBrains Mono", monospace', 18, 13);
+  ctx.fillStyle = '#555555';
+  ctx.textAlign = 'left';
+  ctx.textBaseline = 'alphabetic';
+  ctx.fillText(confirmText, rx, lineY + 26);
+
   // Table rows
   const rows = [
-    ['TO',         document.getElementById('fTo').value.trim()],
+    ['TO',         toVal],
     ['DATE (UTC)', document.getElementById('fDate').value.trim()],
     ['TIME (UTC)', document.getElementById('fTime').value.trim()],
     ['FREQ',       document.getElementById('fFreq').value.trim()],
     ['MODE',       document.getElementById('fMode').value.trim()],
     ['RST',        document.getElementById('fRst').value.trim()],
-    ['QSO / SWL',  document.getElementById('fDir').value],
+    ['QSO / SWL',  dirVal],
     ['VIA',        document.getElementById('fVia').value.trim()],
     ['PROP',       document.getElementById('fProp').value.trim()]
   ];
 
   const signAreaH = 54;
-  const tableTop = lineY + 14;
+  const tableTop = lineY + 38;
   const tableBottom = ry + rh - signAreaH;
   const rowH = (tableBottom - tableTop) / rows.length;
   const labelW = 245;
