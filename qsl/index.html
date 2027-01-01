@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>QSL 卡片生成器 - BG7XTQ</title>
+<title>QSL Card Generator - BG7XTQ</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
@@ -21,7 +21,7 @@ html,body{margin:0;padding:0}
 body{
   background:var(--bg);
   color:var(--text);
-  font-family:"JetBrains Mono",-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",monospace;
+  font-family:"JetBrains Mono",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
   font-size:14px;
   line-height:1.5;
   -webkit-font-smoothing:antialiased;
@@ -96,13 +96,13 @@ canvas#cardCanvas{
 <body>
 
 <header class="app-head">
-  <h1>QSL 卡片生成器</h1>
+  <h1>QSL Card Generator</h1>
 </header>
 
 <main class="layout">
   <aside class="panel">
     <section style="display:flex;flex-direction:column;gap:10px">
-      <div class="sec-title">通联表格信息</div>
+      <div class="sec-title">Contact Details</div>
 
       <div class="field">
         <label for="fTo">TO</label>
@@ -160,8 +160,8 @@ canvas#cardCanvas{
 
   <section class="stage-wrap">
     <div class="toolbar">
-      <button class="btn primary" id="btnPng">下载 PNG</button>
-      <button class="btn" id="btnPdf">下载 PDF</button>
+      <button class="btn primary" id="btnPng" type="button">Download PNG</button>
+      <button class="btn" id="btnPdf" type="button">Download PDF</button>
     </div>
 
     <div class="stage">
@@ -176,18 +176,18 @@ const W = Math.round(5.5 * DPI); // 1650
 const H = Math.round(3.5 * DPI); // 1050
 const MM = DPI / 25.4;           // 11.811 px/mm
 
-// 整体安全边距：上、左、右各 5.5 mm (65 px)，底部 15 mm (177 px)
-const MARGIN_TOP = Math.round(5.5 * MM);    // 65 px
-const MARGIN_LEFT = Math.round(5.5 * MM);   // 65 px
-const MARGIN_RIGHT = Math.round(5.5 * MM);  // 65 px
+// Safety margins: 5.5 mm (65 px) on top, left, right, and bottom
+const MARGIN_TOP = Math.round(5.5 * MM);     // 65 px
+const MARGIN_LEFT = Math.round(5.5 * MM);    // 65 px
+const MARGIN_RIGHT = Math.round(5.5 * MM);   // 65 px
 const MARGIN_BOTTOM = Math.round(5.5 * MM);  // 65 px
-const GAP = Math.round(5.5 * MM);           // 左右两栏中缝间距 65 px
-const MIN_TABLE_W = 560;                    // 右侧表格最小宽度保底
+const GAP = Math.round(5.5 * MM);            // Gutter between columns: 65 px
+const MIN_TABLE_W = 560;                     // Minimum table width on the right
 
 const canvas = document.getElementById('cardCanvas');
 const ctx = canvas.getContext('2d');
 
-// 默认直接加载同目录的 xmas.jpg
+// Load default artwork from images/xmas.jpg
 const artImg = new Image();
 artImg.onload = drawCard;
 artImg.onerror = drawCard;
@@ -214,13 +214,13 @@ function drawCard(){
   ctx.fillStyle = '#ffffff';
   ctx.fillRect(0, 0, W, H);
 
-  // 整体安全区尺寸（扣除四周安全边距）
+  // Safe area dimensions after deducting margins
   const innerX = MARGIN_LEFT;
   const innerY = MARGIN_TOP;
-  const innerW = W - MARGIN_LEFT - MARGIN_RIGHT; // 1520 px
-  const innerH = H - MARGIN_TOP - MARGIN_BOTTOM; // 808 px
+  const innerW = W - MARGIN_LEFT - MARGIN_RIGHT;
+  const innerH = H - MARGIN_TOP - MARGIN_BOTTOM;
 
-  // 计算左侧图片尺寸：按原始比例缩放，优先撑满安全区高度 innerH
+  // Left artwork sizing: preserve aspect ratio, prioritizing innerH
   let imgDrawW = (innerW - GAP) / 2;
   let imgDrawH = innerH;
   let imgDrawY = innerY;
@@ -230,7 +230,7 @@ function drawCard(){
     const maxImgW = innerW - GAP - MIN_TABLE_W;
     imgDrawW = innerH * ratio;
     if(imgDrawW > maxImgW){
-      // 若原图过宽，则限制最大宽度并等比缩小高度，垂直居中
+      // Clamp width if too wide, then scale height proportionally and center vertically
       imgDrawW = maxImgW;
       imgDrawH = imgDrawW / ratio;
       imgDrawY = innerY + (innerH - imgDrawH) / 2;
@@ -241,13 +241,13 @@ function drawCard(){
     ctx.fillRect(innerX, innerY, imgDrawW, innerH);
   }
 
-  // 右侧表格区域：根据左侧图片宽度自动调整，保留中缝 GAP 和右侧安全边距
+  // Right table area: auto-adjusted based on artwork width
   const rx = innerX + imgDrawW + GAP;
   const ry = innerY;
   const rw = innerW - imgDrawW - GAP;
   const rh = innerH;
 
-  // 右侧顶部红色大字号呼号 BG7XTQ
+  // Callsign header
   const callY = ry + 66;
   ctx.fillStyle = '#c62828';
   ctx.font = '700 84px "JetBrains Mono", monospace';
@@ -255,7 +255,7 @@ function drawCard(){
   ctx.textBaseline = 'alphabetic';
   ctx.fillText('BG7XTQ', rx, callY);
 
-  // 呼号下方黑色分隔线
+  // Divider below callsign
   const lineY = ry + 88;
   ctx.strokeStyle = '#111111';
   ctx.lineWidth = 4;
@@ -264,17 +264,17 @@ function drawCard(){
   ctx.lineTo(rx + rw, lineY);
   ctx.stroke();
 
-  // 表格数据
+  // Table rows
   const rows = [
-    ['TO', document.getElementById('fTo').value.trim()],
-    ['DATE (UTC)',        document.getElementById('fDate').value.trim()],
-    ['TIME (UTC)',        document.getElementById('fTime').value.trim()],
+    ['TO',         document.getElementById('fTo').value.trim()],
+    ['DATE (UTC)', document.getElementById('fDate').value.trim()],
+    ['TIME (UTC)', document.getElementById('fTime').value.trim()],
     ['FREQ',       document.getElementById('fFreq').value.trim()],
-    ['MODE',            document.getElementById('fMode').value.trim()],
-    ['RST',             document.getElementById('fRst').value.trim()],
-    ['QSO / SWL',       document.getElementById('fDir').value],
-    ['VIA',             document.getElementById('fVia').value.trim()],
-    ['PROP',            document.getElementById('fProp').value.trim()]
+    ['MODE',       document.getElementById('fMode').value.trim()],
+    ['RST',        document.getElementById('fRst').value.trim()],
+    ['QSO / SWL',  document.getElementById('fDir').value],
+    ['VIA',        document.getElementById('fVia').value.trim()],
+    ['PROP',       document.getElementById('fProp').value.trim()]
   ];
 
   const signAreaH = 54;
@@ -288,21 +288,18 @@ function drawCard(){
     const y0 = tableTop + i * rowH;
     const cy = y0 + rowH / 2;
 
-    // 左侧项目名
     ctx.fillStyle = '#444444';
     ctx.font = '600 22px "JetBrains Mono", monospace';
     ctx.textAlign = 'left';
     ctx.textBaseline = 'middle';
     ctx.fillText(label, rx, cy);
 
-    // 右侧内容值
     const displayVal = val || '';
     fitText(displayVal, valMaxW, '600 {S}px "JetBrains Mono", monospace', 25, 16);
     ctx.fillStyle = '#111111';
     ctx.textAlign = 'right';
     ctx.fillText(displayVal, rx + rw, cy);
 
-    // 行分割线
     ctx.strokeStyle = i === rows.length - 1 ? '#111111' : '#d0d0d0';
     ctx.lineWidth = i === rows.length - 1 ? 3 : 1.5;
     ctx.beginPath();
@@ -311,7 +308,7 @@ function drawCard(){
     ctx.stroke();
   });
 
-  // 表格右下角 73 de Funing
+  // Footer sign-off
   ctx.fillStyle = '#111111';
   ctx.font = '600 26px "JetBrains Mono", monospace';
   ctx.textAlign = 'right';
@@ -319,26 +316,31 @@ function drawCard(){
   ctx.fillText('73 de Funing', rx + rw, ry + rh - 10);
 }
 
-// 导出文件名
 function getFileBase(){
   const to = (document.getElementById('fTo').value.trim() || 'SWL').replace(/[^A-Za-z0-9_-]/g, '_');
   const d = (document.getElementById('fDate').value.trim() || '').replace(/[^A-Za-z0-9_-]/g, '');
   return `QSL_BG7XTQ_${to}${d ? '_' + d : ''}`;
 }
 
-// 导出 PNG (300 DPI)
+function triggerDownload(blob, filename){
+  if(!blob) return;
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+// Export PNG (300 DPI)
 document.getElementById('btnPng').addEventListener('click', () => {
   drawCard();
-  canvas.toBlob(blob => {
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob);
-    a.download = getFileBase() + '.png';
-    a.click();
-    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
-  }, 'image/png');
+  canvas.toBlob(blob => triggerDownload(blob, getFileBase() + '.png'), 'image/png');
 });
 
-// 纯原生生成单页横向 PDF（5.5 × 3.5 in = 396 × 252 pt），零第三方库
+// Standalone single-page landscape PDF generator (5.5 x 3.5 in = 396 x 252 pt)
 function buildSinglePagePdf(jpegBytes, imgW, imgH){
   const ptW = 396; // 5.5 * 72
   const ptH = 252; // 3.5 * 72
@@ -382,17 +384,14 @@ function buildSinglePagePdf(jpegBytes, imgW, imgH){
 document.getElementById('btnPdf').addEventListener('click', () => {
   drawCard();
   canvas.toBlob(async blob => {
+    if(!blob) return;
     const ab = await blob.arrayBuffer();
     const pdfBlob = buildSinglePagePdf(new Uint8Array(ab), W, H);
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(pdfBlob);
-    a.download = getFileBase() + '.pdf';
-    a.click();
-    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    triggerDownload(pdfBlob, getFileBase() + '.pdf');
   }, 'image/jpeg', 0.96);
 });
 
-// 等待 JetBrains Mono 加载完成后首次渲染
+// Render once JetBrains Mono is ready
 if(document.fonts && document.fonts.ready){
   document.fonts.ready.then(drawCard);
 } else {
