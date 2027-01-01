@@ -138,7 +138,6 @@
 - [2026-05-08~12 Russia ISS SSTV Diploma](#russia-iss-sstv-diploma-2026-05-08)
 - [2024-12-04 SSTV Diploma - Palace of Pioneers](#sstv-diploma-85th-anniversary-of-the-palace-of-pioneers-2024-12-04)
 - [RS40S Special Event "Victory Day"](#rs40s-victory-day-2025-05-09)
-- [RS40S School Space Telescope](#rs40s-school-space-telescope-2025-05-07)
 - [RS40S Special Event "World Amateur Radio Day"](#rs40s-world-amateur-radio-day-2025-04-18)
 - [RS40S Special Event "Cosmonautics Day"](#rs40s-cosmonautics-day-2025-04-12)
 - [RS40S Special Event "April Fool's Day"](#rs40s-april-fool-s-day-2025-04-01)
@@ -375,13 +374,6 @@
 **RS40S Special Event "Victory Day" (2025-05-09) - SSTV (digital)**  
 [🔝 Back to Index](#top)  
 ![assets/images/rs40s_victory_day.jpg](assets/images/rs40s_victory_day.jpg)
-
----
-
-<a id="rs40s-school-space-telescope-2025-05-07"></a>
-**RS40S School Space Telescope (2025-05-07) - SSTV (digital)  [Frequency: 435.825 (!)]**  
-[🔝 Back to Index](#top)  
-![assets/images/2025-05-07_UMKA-1_RS40S.jpg](assets/images/2025-05-07_UMKA-1_RS40S.jpg)
 
 ---
 
