@@ -369,7 +369,7 @@
 ---
 
 <a id="rs40s-school-space-telescope-2025-05-07"></a>
-**RS40S School Space Telescope (2025-05-07) - SSTV (digital)**  
+**RS40S School Space Telescope (2025-05-07) - SSTV (digital)  [Frequency: 435.825 (!)]**  
 [🔝 Back to Index](#top)  
 ![assets/images/2025-05-07_UMKA-1_RS40S.jpg](assets/images/2025-05-07_UMKA-1_RS40S.jpg)
 
